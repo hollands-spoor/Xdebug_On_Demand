@@ -1,5 +1,4 @@
 *
-!.gitignore
 !README.md
 !apache_debug.ps1
 !apache_mode_status.ps1
